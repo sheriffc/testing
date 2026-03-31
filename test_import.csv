@@ -1,0 +1,4 @@
+sku,name,category_name,selling_price,cost_price,unit,min_stock_level,max_stock_level,reorder_point,status
+TEST-001,Test Product 1,Antibiotics,1500,700,piece,50,250,75,active
+TEST-002,Test Product 2,Pain Relief,2000,900,piece,75,300,100,active
+TEST-003,Test Product 3,Vitamins,3500,1500,piece,100,400,150,active

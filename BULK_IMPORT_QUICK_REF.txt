@@ -1,0 +1,76 @@
+# Bulk Import - Quick Reference
+
+## Access
+**Products** → **Bulk Import** button
+
+## Supported Formats
+- Excel: .xlsx, .xls
+- CSV: .csv (comma or semicolon separated)
+- Max size: 5MB
+
+## Required Columns
+✓ `sku` - Unique product code  
+✓ `name` - Product name  
+✓ `selling_price` - Retail price (SLL)  
+✓ `cost_price` - Cost price (SLL)
+
+## Optional Columns
+- `category_name` - Must match existing category
+- `description` - Product description
+- `wholesale_price` - Bulk/wholesale price
+- `unit` - piece|kg|liter|meter|box|pack (default: piece)
+- `min_stock_level` - Low stock alert level
+- `max_stock_level` - Storage capacity
+- `reorder_point` - Reorder trigger point
+- `status` - active|inactive|discontinued (default: active)
+- `barcode` - Product barcode
+- `weight` - Weight in kg
+
+## Options
+- **Skip Duplicates**: Ignore products with existing SKU
+- **Update Existing**: Overwrite products with matching SKU
+
+## Working with Data
+
+### Prices
+```
+✓ Correct: 2500
+✗ Wrong:   2,500 or SLL 2500
+```
+
+### Categories
+Must exactly match system categories:
+- Antibiotics, Pain Relief, Cold & Flu
+- Vitamins, First Aid, Skincare, Digestive
+
+### Status Values
+```
+active (default) | inactive | discontinued
+```
+
+### Units (Measurement)
+```
+piece (default) | kg | liter | meter | box | pack
+```
+
+## Tips
+1. Download template first
+2. Test with 5-10 products
+3. Validate category names exist
+4. No currency symbols in prices
+5. No commas in numbers
+6. Single file per import (can do multiple imports)
+
+## Results Summary
+- **Successfully Imported**: Products created/updated
+- **Skipped**: Duplicates (when skip enabled)
+- **Failed**: Validation errors (details shown)
+
+## Error Resolution
+1. Review error messages
+2. Fix data in source file
+3. Re-upload corrected file
+4. Most products succeed even if some fail
+
+---
+**Note**: Bulk import is restricted to Admin and Manager roles only.
